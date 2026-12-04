@@ -16,4 +16,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: MonBazouMod-jar
-          path: build/libs/*.jar
+          path: MonMineClean/build/libs/*.jar
