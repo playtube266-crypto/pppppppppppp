@@ -14,7 +14,7 @@ jobs:
           distribution: 'temurin'
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '4.4.1'
+          gradle-version: '8.5'
       - name: Find and Build
         run: |
           BUILD_DIR=$(dirname "$(find . -name "build.gradle" | head -n 1)")
