@@ -1,0 +1,22 @@
+itemGroup.monbazou_tab=Mon Bazou
+
+tile.maple_log.name=Кленовое бревно
+tile.maple_planks.name=Кленовые доски
+tile.maple_leaves.name=Кленовая листва
+tile.spile.name=Краник для сока
+tile.special_bush.name=Особенный кустик
+
+item.poutine.name=Путин
+item.maple_syrup.name=Банка кленового сиропа
+item.coffee.name=Чашка кофе
+item.maple_sapling.name=Саженец клёна
+item.maple_sap_bucket.name=Ведро кленового сока
+item.french_fries.name=Картофель фри
+item.cheese_curds.name=Сырный творог
+item.gravy.name=Подливка
+item.special_seeds.name=Семена особенного кустика
+item.special_leaves.name=Листья особенного кустика
+item.special_pack.name=Полная упаковка (10 шт.)
+item.special_mega_pack.name=Огромная упаковка (9 пачек)
+
+death.attack.heart_attack=%1$s умер от остановки сердца из-за сильной тревожности
