@@ -1,34 +1,20 @@
-buildscript {
-    repositories {
-        maven {
-            name = "forge"
-            url = "https://minecraftforge.net"
-        }
-        maven {
-            name = "forge-old"
-            url = "https://minecraftforge.net"
-        }
-        maven {
-            name = "jitpack"
-            url = "https://jitpack.io"
-        }
-        mavenCentral()
-    }
-    dependencies {
-        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
-    }
+plugins {
+    id 'com.gtnewhorizons.retrofuturagradle' version '1.3.34'
 }
-
-apply plugin: 'net.minecraftforge.gradle.forge'
 
 version = "1.0"
 group = "com.example.examplemod"
 archivesBaseName = "monbazoumod"
 
-sourceCompatibility = targetCompatibility = '1.8'
-
 minecraft {
-    version = "1.12.2-14.23.5.2847"
-    runDir = "run"
-    mappings = "snapshot_20171003"
+    mcVersion = '1.12.2'
 }
+
+repositories {
+    maven {
+        name = 'GTNH Maven'
+        url = 'https://gtnewhorizons.com'
+    }
+    mavenCentral()
+}
+
