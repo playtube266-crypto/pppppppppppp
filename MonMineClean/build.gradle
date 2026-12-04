@@ -1,6 +1,18 @@
-plugins {
-    id 'com.gtnewhorizons.retrofuturagradle' version '1.3.34'
+buildscript {
+    repositories {
+        maven {
+            name = 'GTNH Maven'
+            url = 'https://gtnewhorizons.com'
+        }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.gtnewhorizons:RetroFuturaGradle:1.4.2'
+    }
 }
+
+apply plugin: 'com.gtnewhorizons.retrofuturagradle'
 
 version = "1.0"
 group = "com.example.examplemod"
@@ -17,4 +29,3 @@ repositories {
     }
     mavenCentral()
 }
-
